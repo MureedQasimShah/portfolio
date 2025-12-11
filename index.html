@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Engineer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of a Senior DevOps Engineer specializing in Cloud, CI/CD, and Automation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://fav.farm/☁️">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo"></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="greeting">Hello, I'm</span>
+                    <h1 class="name">Mureed Qasim Shah</h1>
+                    <h2 class="role">Senior Cloud DevOps Engineer</h2>
+                    <p class="bio">Results-oriented Cloud DevOps Engineer with 3+ years of experience specializing
+                        in AWS, Kubernetes, and Automation. Proven track record of migrating monolithic applications to
+                        containerized microservices (EKS/LKE) and reducing operational costs by 50% through custom
+                        monitoring & observability solutions. Expert in implementing GitOps (ArgoCD), Terraform, and
+                        CI/CD pipelines
+                        to drive infrastructure stability and deployment speed.</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Contact Me</a>
+                        <a href="#experience" class="btn btn-secondary">View Work</a>
+                        <a href="Qasim_DevOps_Resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-num">3+</span>
+                            <span class="stat-desc">Years Exp</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">20+</span>
+                            <span class="stat-desc">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">99.9%</span>
+                            <span class="stat-desc">Uptime</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <img src="profile.png" alt="Mureed Qasim Shah">
+                    <div class="terminal-window hero-terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="close"></span>
+                                <span class="minimize"></span>
+                                <span class="maximize"></span>
+                            </div>
+                            <div class="terminal-title">mureed@devops:~$</div>
+                        </div>
+                        <div class="terminal-body" id="terminal-body">
+                            <!-- Content will be injected by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>As a Senior DevOps Engineer, I specialize in designing and implementing robust, scalable, and
+                            secure infrastructure. My passion lies in automating repetitive tasks and optimizing
+                            workflows to enable faster and more reliable software delivery.</p>
+                        <p>I have extensive experience with major cloud providers and a deep understanding of the entire
+                            software development lifecycle. I thrive in collaborative environments and enjoy mentoring
+                            teams on DevOps best practices.</p>
+                        <ul class="info-list">
+                            <li><span>Location:</span> Lahore, Pakistan</li>
+                            <li><span>Email:</span> qasimnoman17209@gmail.com</li>
+                            <li><span>Availability:</span> Open for opportunities</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Technical Arsenal</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fa-brands fa-aws"></i>
+                        <h3>Cloud Platforms</h3>
+                        <p>AWS, Azure, Google Cloud Platform</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-brands fa-docker"></i>
+                        <h3>Containerization</h3>
+                        <p>Docker, Kubernetes, Helm, ECS</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-code-branch"></i>
+                        <h3>CI/CD</h3>
+                        <p>Jenkins, GitLab CI, GitHub Actions, CircleCI</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-server"></i>
+                        <h3>IaC & Config</h3>
+                        <p>Terraform, Ansible, CloudFormation, Pulumi</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Monitoring</h3>
+                        <p>Prometheus, Grafana, ELK Stack, Datadog</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3>Security</h3>
+                        <p>DevSecOps, SonarQube, Vault, IAM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience">
+            <div class="container">
+                <h2 class="section-title">Professional Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Feb 2023 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Cloud DevOps Engineer</h3>
+                            <h4>GoSaaS, Inc.</h4>
+                            <ul>
+                                <li><strong>Migration & Orchestration:</strong> Led the strategic migration of 5+ major
+                                    enterprise products from legacy EC2-based deployments to Kubernetes (EKS & LKE),
+                                    enhancing scalability and fault tolerance.</li>
+                                <li><strong>GitOps Implementation:</strong> Engineered a robust GitOps workflow using
+                                    ArgoCD for continuous deployment and Jenkins for continuous integration, achieving
+                                    fully automated, zero-downtime releases.</li>
+                                <li><strong>Monitoring & Observability:</strong> Implemented the Kube-Prometheus-Stack
+                                    (Prometheus, Grafana, Loki) across 5+ enterprise products on LKE, replacing managed
+                                    services and reducing costs by 50%.</li>
+                                <li><strong>Infrastructure as Code (IaC):</strong> Provisioned and managed secure,
+                                    multi-region cloud infrastructure on AWS and Oracle Cloud (OCI) using Terraform,
+                                    ensuring environment consistency across Dev, Stage, and Prod.</li>
+                                <li><strong>CI/CD Automation:</strong> Designed end-to-end pipelines to build and push
+                                    Docker images to AWS ECR, reducing manual intervention by 90% and accelerating the
+                                    software delivery lifecycle.</li>
+                                <li><strong>Security & Compliance:</strong> Hardened infrastructure security by
+                                    implementing CIS Benchmarks and deploying Teleport and Wazuh for centralized access
+                                    control and endpoint threat detection.</li>
+                                <li><strong>Configuration Management:</strong> Streamlined server provisioning and
+                                    configuration using Ansible playbooks and Bash/Python scripting, eliminating manual
+                                    configuration drift.</li>
+                                <li><strong>Database Management:</strong> Managed AWS RDS high availability,
+                                    implementing automated backup strategies and point-in-time restoration to ensure
+                                    business continuity.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Jun 2022 - Sep 2022</div>
+                        <div class="timeline-content">
+                            <h3>DevOps Engineer Intern</h3>
+                            <h4>SkipQ | Remote</h4>
+                            <ul>
+                                <li>Developed infrastructure-as-code solutions for web-health monitoring using
+                                    CloudWatch and SNS.</li>
+                                <li>Automated CI/CD deployment pipelines with auto-rollback capabilities for high
+                                    availability.</li>
+                                <li>Built serverless CRUD APIs using AWS API Gateway, Lambda, and DynamoDB.</li>
+                                <li>Gained extensive hands-on experience with AWS core services (VPC, EC2), Docker
+                                    containerization, and Linux administration.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <h3 class="category-title">Infrastructure Projects</h3>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-brands fa-aws"></i>
+                            <h3>Enterprise On-Prem SaaS Migration to EKS</h3>
+                        </div>
+                        <p>Migrated a On-Prem SaaS platform to a highly available, multi-region AWS EKS setup,
+                            ensuring seamless scalability and zero-downtime deployments.</p>
+                        <ul class="project-tags">
+                            <li>AWS EKS</li>
+                            <li>ArgoCD</li>
+                            <li>Redis</li>
+                            <li>Prometheus</li>
+                            <li>Grafana</li>
+                            <li>Docker</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-rocket"></i> 20+ Deploys/Day</li>
+                            <li><i class="fa-solid fa-arrow-down"></i> 35% Cost Reduction</li>
+                            <li><i class="fa-solid fa-check-circle"></i> 99.95% Uptime</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-infinity"></i>
+                            <h3>Fintech CI/CD Automation</h3>
+                        </div>
+                        <p>CI/CD Automation for Fintech Startup
+Transformed a manual, error-prone deployment process into a fully automated CI/CD pipeline, enabling fast, reliable releases for a 15-engineer team.</p>
+                        <ul class="project-tags">
+                            <li>K8s</li>
+                            <li>AWS</li>
+                            <li>Jenkins</li>
+                            <li>SonarQube</li>
+                            <li>Docker</li>
+                            <li>Groovy</li>
+                            <li>GitHubActions</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-gauge-high"></i> 25+ Deploys/Week</li>
+                            <li><i class="fa-solid fa-bug"></i> -65% Incidents</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-network-wired"></i>
+                            <h3>Microservices Architecture Deployment on AWS</h3>
+                        </div>
+                        <p>Decomposed a monolithic SaaS into 8 scalable microservices on AWS EKS, establishing a
+                            resilient architecture with enhanced traffic management and observability.</p>
+                        <ul class="project-tags">
+                            <li>Kubernetes</li>
+                            <li>Docker</li>
+                            <li>CI/CD</li>
+                            <li>AWS EKS</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-bolt"></i> 200ms Latency</li>
+                            <li><i class="fa-solid fa-server"></i> 10x Traffic Growth</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 10 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-server"></i>
+                            <h3>Trading App Deployment on VPS</h3>
+                        </div>
+                        <p>Deployed and optimized a Python trading application with Redis and PostgreSQL on a VPS
+                            environment.</p>
+                        <ul class="project-tags">
+                            <li>Linux VPS</li>
+                            <li>Python/Gunicorn</li>
+                            <li>Redis</li>
+                            <li>PostgreSQL</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 11 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-database"></i>
+                            <h3>ClickHouse DB Setup & Security</h3>
+                        </div>
+                        <p>Setup secure ClickHouse server with Nginx reverse proxy, SSL termination, and public access
+                            configuration.</p>
+                        <ul class="project-tags">
+                            <li>ClickHouse</li>
+                            <li>Nginx</li>
+                            <li>SSL/TLS</li>
+                            <li>Linux</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 12 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-terminal"></i>
+                            <h3>Linux Server Maintenance Automation</h3>
+                        </div>
+                        <p>Advanced Bash/Expect scripts for automated service management and maintenance across 10 Linux
+                            servers.</p>
+                        <ul class="project-tags">
+                            <li>Bash Scripting</li>
+                            <li>Expect</li>
+                            <li>Cron</li>
+                            <li>Linux</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="category-title">Monitoring Projects</h3>
+                <div class="projects-grid">
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h3>SEBI CCI Compliance Dashboard 🛡️📊</h3>
+                        </div>
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img src="sebi_dashboard.png" class="gallery-img active" onclick="openModal(this)">
+                                <img src="sebi_dashboard.png" class="gallery-img" onclick="openModal(this)">
+                                <img src="sebi_dashboard.png" class="gallery-img" onclick="openModal(this)">
+                            </div>
+                            <button class="gallery-btn prev" onclick="moveSlide(-1, this)">&#10094;</button>
+                            <button class="gallery-btn next" onclick="moveSlide(1, this)">&#10095;</button>
+                        </div>
+                        <p>A robust, automated solution for monitoring SEBI's Cyber Capability Index (CCI), tracking 23
+                            critical parameters across 6 domains including Governance, Identify, and Protect.</p>
+                        <ul class="project-tags">
+                            <li>Python</li>
+                            <li>Prometheus</li>
+                            <li>Grafana</li>
+                            <li>Loki</li>
+                            <li>Docker</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-chart-pie"></i> Smart Scoring</li>
+                            <li><i class="fa-solid fa-chart-line"></i> Maturity Tracking</li>
+                            <li><i class="fa-solid fa-file-contract"></i> Audit Trails</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-file-invoice"></i>
+                            <h3>Document Processing Observability 📄🔍</h3>
+                        </div>
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img src="migrol_monitor_1.png" class="gallery-img active" onclick="openModal(this)">
+                                <img src="migrol_monitor_2.png" class="gallery-img" onclick="openModal(this)">
+                            </div>
+                            <button class="gallery-btn prev" onclick="moveSlide(-1, this)">&#10094;</button>
+                            <button class="gallery-btn next" onclick="moveSlide(1, this)">&#10095;</button>
+                        </div>
+                        <p>Comprehensive monitoring solution for MIGROL's document pipeline, tracking real-time flow
+                            across microservices with transaction tracing and bottleneck detection.</p>
+
+                        <ul class="project-tags">
+                            <li>Grafana 11.2</li>
+                            <li>Loki</li>
+                            <li>Prometheus</li>
+                            <li>Kubernetes</li>
+                            <li>Python</li>
+                            <li>LogQL</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-clock"></i> Reduced MTTD</li>
+                            <li><i class="fa-solid fa-eye"></i> Instant Visibility</li>
+                            <li><i class="fa-solid fa-bell"></i> Proactive Alerting</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <h3>Production-Grade Monitoring Stack</h3>
+                        </div>
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img src="ecommerce_monitor.png" class="gallery-img active" onclick="openModal(this)">
+                            </div>
+                            <button class="gallery-btn prev" onclick="moveSlide(-1, this)">&#10094;</button>
+                            <button class="gallery-btn next" onclick="moveSlide(1, this)">&#10095;</button>
+                        </div>
+                        <p>Three-tier observability stack for an e-commerce platform processing 100k+ daily
+                            transactions, reducing mean time to detection (MTTD) to under 2 minutes.</p>
+                        <ul class="project-tags">
+                            <li>Prometheus</li>
+                            <li>Fluent Bit</li>
+                            <li>Loki</li>
+                            <li>AlertManager</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-clock"></i> MTTD < 2 min</li>
+                            <li><i class="fa-solid fa-database"></i> -70% Log Costs</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 7 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-solid fa-ticket"></i>
+                            <h3>Real-Time Ticketing Dashboard for MSP (Syncro Integration) 🎫</h3>
+                        </div>
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img src="syncro_dashboard.png" class="gallery-img active" onclick="openModal(this)">
+                            </div>
+                            <button class="gallery-btn prev" onclick="moveSlide(-1, this)">&#10094;</button>
+                            <button class="gallery-btn next" onclick="moveSlide(1, this)">&#10095;</button>
+                        </div>
+                        <p>Real-time ticketing analytics dashboard integrated with Syncro, providing instant visibility
+                            into SLAs, technician performance, and ticket statuses.</p>
+
+                        <ul class="project-tags">
+                            <li>PostgreSQL</li>
+                            <li>Python ETL</li>
+                            <li>Grafana</li>
+                            <li>Linux</li>
+                            <li>Syncro API</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-check-double"></i> 50+ Active Tickets</li>
+                            <li><i class="fa-solid fa-stopwatch"></i> SLA Tracking</li>
+                            <li><i class="fa-solid fa-users"></i> Tech Productivity</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 8 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-brands fa-wordpress"></i>
+                            <h3>WordPress Multi-Site Performance Monitoring Solution 🚀</h3>
+                        </div>
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img src="wp_monitor_1.png" class="gallery-img active" onclick="openModal(this)">
+                                <img src="wp_monitor_2.png" class="gallery-img" onclick="openModal(this)">
+                                <img src="wp_monitor_3.png" class="gallery-img" onclick="openModal(this)">
+                                <img src="wp_monitor_4.png" class="gallery-img" onclick="openModal(this)">
+                            </div>
+                            <button class="gallery-btn prev" onclick="moveSlide(-1, this)">&#10094;</button>
+                            <button class="gallery-btn next" onclick="moveSlide(1, this)">&#10095;</button>
+                        </div>
+                        <p>Complete monitoring infrastructure tracking CPU, memory, and resource usage for individual
+                            WordPress websites on shared VPS servers.</p>
+
+                        <ul class="project-tags">
+                            <li>Process Exporter</li>
+                            <li>Prometheus</li>
+                            <li>Grafana</li>
+                            <li>PHP-FPM</li>
+                            <li>Bash Scripting</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-magnifying-glass"></i> Per-Site Metrics</li>
+                            <li><i class="fa-solid fa-microchip"></i> CPU Tracking</li>
+                            <li><i class="fa-solid fa-server"></i> VPS Optimization</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 9 -->
+                    <div class="project-card">
+                        <div class="card-header">
+                            <i class="fa-brands fa-google"></i>
+                            <h3>Google Analytics to Grafana</h3>
+                        </div>
+                        <div class="project-gallery">
+                            <div class="gallery-container">
+                                <img src="ga_grafana.png" class="gallery-img active" onclick="openModal(this)">
+                            </div>
+                            <button class="gallery-btn prev" onclick="moveSlide(-1, this)">&#10094;</button>
+                            <button class="gallery-btn next" onclick="moveSlide(1, this)">&#10095;</button>
+                        </div>
+                        <p>Migrated GA dashboards to Grafana for real-time, customizable monitoring and alerting
+                            capabilities, offering deeper insights into user behavior.</p>
+                        <ul class="project-tags">
+                            <li>Grafana</li>
+                            <li>BigQuery</li>
+                            <li>Google API</li>
+                        </ul>
+                        <ul class="project-stats">
+                            <li><i class="fa-solid fa-bell"></i> Custom Alerts</li>
+                            <li><i class="fa-solid fa-bolt"></i> Real-time Data</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Discuss Your Infrastructure</h3>
+                        <p>Whether you need to scale your application, secure your cloud, implement monitoring, or
+                            automate your pipelines,
+                            I'm here to help.</p>
+                        <div class="contact-links">
+                            <a href="mailto:qasimnoman17209@gmail.com" class="contact-link"><i
+                                    class="fa-solid fa-envelope"></i> qasimnoman17209@gmail.com</a>
+                            <a href="https://www.linkedin.com/in/qasimshah710/" target="_blank" class="contact-link"><i
+                                    class="fa-brands fa-linkedin"></i> LinkedIn Profile</a>
+                            <a href="https://github.com/MureedQasimShah" target="_blank" class="contact-link"><i
+                                    class="fa-brands fa-github"></i> GitHub Profile</a>
+                            <a href="https://x.com/Qasimshah710" target="_blank" class="contact-link"><i
+                                    class="fa-brands fa-x-twitter"></i> X / Twitter</a>
+                            <a href="https://wa.me/923037526845" target="_blank" class="contact-link"><i
+                                    class="fa-brands fa-whatsapp"></i> +92 303 7526845</a>
+                        </div>
+                    </div>
+                    <form action="https://formspree.io/f/xrbnobda" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2025 Mureed Qasim Shah. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/qasimshah710/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/MureedQasimShah" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://x.com/Qasimshah710" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox-modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <button class="lightbox-nav prev" onclick="changeLightboxImage(-1)">&#10094;</button>
+        <img class="lightbox-content" id="lightbox-img">
+        <button class="lightbox-nav next" onclick="changeLightboxImage(1)">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
